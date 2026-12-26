@@ -1,9 +1,5 @@
-surum=0.8.8
-boy=385024
-sha256=0f761c73ed58ad4bd5005d81acbfbd0e41425e7dbe54147e3804a323366d1fa4
-not=Bufflar bitince hemen ana silaha döner, buff silahında takılı kalmaz
-not=Tek elli silaha dönünce kalkanı geri takar
-not=Yeni karakterin profili kendiliğinden oluşur
-not=Öndeki oyun penceresinin ayarları ekrana gelir
-not=Oyun klasörü seçilince oyun verisi kendiliğinden okunur
-not=Oto güncelleme
+surum=0.8.9
+boy=388096
+sha256=c4ebad536ebbd33b7836c0e85c9f01d350105f230985bd5525a3c34b899b7596
+not=Oto PT: listedeki oyuncu yakındaysa kendiliğinden davet edilir
+not=Canı azalan hedef artık yarıda bırakılmaz (yüksek canlı canavarlar)
