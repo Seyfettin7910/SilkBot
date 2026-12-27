@@ -1,5 +1,7 @@
-surum=0.8.9
-boy=388096
-sha256=c4ebad536ebbd33b7836c0e85c9f01d350105f230985bd5525a3c34b899b7596
-not=Oto PT: listedeki oyuncu yakındaysa kendiliğinden davet edilir
-not=Canı azalan hedef artık yarıda bırakılmaz (yüksek canlı canavarlar)
+surum=0.8.10
+boy=390144
+sha256=991fb64894aef2f1c819a5b7901e25e04dbc41a1c54da18a74397c41bff2a80a
+not=Buff kesilmesi düzeldi: aynı anda biten buffların hepsi yenilenir
+not=Süresi dolan buff, oyundan haber gelmese bile yeniden basılır
+not=Buffer modunda canavar hedefi buffları bekletmez
+not=Oto PT: listedeki oyuncu hep aynı sıklıkta yoklanır, seyrelmez
