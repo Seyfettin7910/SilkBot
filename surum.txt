@@ -1,9 +1,7 @@
-surum=0.8.11
-boy=401408
-sha256=d8e3c777e65ca70d266a45a88fa38a9f02e471ecbec891979e785590a1308ed7
-not=Mercy yüzünden DC düzeldi: her karakter kendi Spirit skill'ini basar
-not=PT lideri X değilse çık çalışıyor
-not=At düğmesi çalışıyor; Sadece listedekilere açıksa lider, listede olmayanı atar
-not=Davette başka partide olanlar sırayı tutmaz
-not=Gizle/Göster yalnızca seçili karaktere işler, hepsi için ayrı düğme var
-not=Tam paket kaydı güncellemeden sonra da devam eder
+surum=0.8.12
+boy=402432
+sha256=895823586d1f93e773d6d4d468910329b6277b997a44cf1e2a261e9cbc05c72a
+not=Saldırı hızlandı: sıraya alınan skill artık silinmiyor, hepsi çıkıyor
+not=Kombo ve bazı CH skillerinden sonra 5 saniye boş bekleme kalktı
+not=CH karakterlerde düz vuruşa takılma düzeldi
+not=Spirit değiştirip + basınca eski skill hatırlanmaz
