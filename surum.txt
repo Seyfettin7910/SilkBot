@@ -1,9 +1,8 @@
-surum=0.8.14
-boy=410112
-sha256=8c85d911033b5365e47522556fe667cee5a7cacd439fc55a3c59fc0dabe93349
-not=Tamircide oyunun kapanması düzeltildi
-not=Şehir döngüsü şehre her gelişte kendiliğinden başlar, kutu işaretlemek gerekmez
-not=Şehirde elle iş yaparken bot bekler, 30 saniye dokunulmazsa devralır; tamiri sen yaptıysan tekrar gitmez
-not=Tamircide bağlantı koparsa geri girince tamir atlanır, gir-kop döngüsü olmaz
-not=Hotan'dan başlayan kasma scriptleri yanlış ölçekte okunmaz
-not=İksirin bekleme süresi girişler arasında hatırlanır
+surum=0.8.15
+boy=415232
+sha256=3cef3bfaa6e66dbfcf0187487344d7c066f1081f21f70e3ab272402ff9ca58f6
+not=Skill yükseltince ya da yeni skill açınca bot hemen yeni seviyeye geçer, liste kendiliğinden yenilenir
+not=Ölünce parti üyesinin ya da Parti listendekilerin canlandırma daveti kabul edilir, sonra kasmaya devam eder
+not=Dirilten olmazsa 3 dakika sonra şehirde doğar, tamir eder, yürüyerek döner (Extra sekmesi, süre değişir ya da kapatılır)
+not=Dönüş yolu kasma yerine ulaşmıyorsa şehirde doğmaz, diriltilmeyi bekler
+not=İksir gecikmesi düzeltildi: HP en fazla 1,5 saniyede bir yeniden denenir, MP torbası süresi dolunca hemen basılır
