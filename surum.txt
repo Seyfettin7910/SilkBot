@@ -5,4 +5,4 @@ not=Şehirde yürüme düzeltildi: 7 şehirde kayıtlı rotanın tam noktaları 
 not=Pet çantasının 5 sayfası da okunur; hepsi sırayla satılır / depolanır
 not=Bot depodayken ya da satarken oyuncu eşya taşırsa bot sırasını bekler (oyun çökmesi düzeltmesi)
 not=Kara kutu: bağlantı kopunca son 5 dakikanın paketleri kendiliğinden kaydedilir (Seyir Durumu'nda düğmesi de var)
-not=Satış ve depolama iki kata yakın hızlandı, petten taşınanlar Seyir'de yazar
+not=Satış ve depolama hızlandı, petten taşınanlar Seyir'de yazar
