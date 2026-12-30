@@ -8,7 +8,7 @@ ZeraX (vSRO 1.10) için bot. Oyunun içine hiçbir şey enjekte edilmez, oyun il
 
 **[SilkBot.exe (en son sürüm)](https://github.com/Seyfettin7910/SilkBot/raw/main/SilkBot.exe)**
 
-Windows 10/11 yeterli, kurulum yok. Boş bir klasöre koyup aç. Sonraki sürümleri kendisi haber verir.
+Windows 10/11 yeterli, kurulum yok. Boş bir klasöre koyup aç. Sonraki sürümleri kendisi haber verir. Yenilikler: [Sürüm Notları](SURUM_NOTLARI.md)
 
 ## İlk kurulum
 
@@ -30,7 +30,7 @@ Yalnızca SilkBot'un açtığı client'lar ve bot çalışırken kopanlar için 
 
 ## Henüz yok
 
-Eşya satma, pot/ok alma, depo, Bağdat şehir yolu, resimli kod, SOCKS proxy, oto görev.
+Ata binme, Bağdat şehir yolu, resimli kod, SOCKS proxy, oto görev.
 
 ## Lisans
 
