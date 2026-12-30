@@ -1,5 +1,13 @@
 # Sürüm Notları
 
+## 0.8.19 (30 Aralık 2026)
+
+- Buffer modu: saldırı listesinde skill olsa da bütün bufflar basılır, saldırı yapılmaz.
+- Şehirde yalnızca kayıtta gerçekten yürünmüş yollar kullanılır, engele saplanma düzeltildi (Donwhang).
+- Takılırsa geri çıkıp yola devam eder, çıkamazsa bir kez return scroll kullanır.
+- Şehirde yürürken ışınlanırsa yolu yeniden kurar, uzaktaki NPC ile boşuna konuşmaz.
+- Alışveriş sırasında botu durdurunca artık 'NPC'de bağlantı koptu' deyip şehir işlerini atlamaz.
+
 ## 0.8.18 (30 Aralık 2026)
 
 **Düzelenler**
