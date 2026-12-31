@@ -1,5 +1,35 @@
 # Sürüm Notları
 
+## 0.8.20 (31 Aralık 2026)
+
+**Yeni: Simya sekmesi (oto + basma)**
+
+- Çantadan eşyayı ve hedef +'yı seç. Elixir'i, eşyanın derecesindeki Lucky Powder'ı ve taşları bot kendisi bulup koyar.
+- +5'ten sonra Immortal, Astral ve Steady basılır. Her biri 6'ya kadar doldurulur, bitince yeniden tamamlanır. Taş ya da powder kalmazsa korumasız basmaz, durur.
+- İstersen STR, INT, HP, MP, dayanıklılık gibi mavi özellikleri de en yüksek değere kadar basar.
+- Malzeme bitince, depocunun yanındaysan depodan alır.
+- Elixir sınırı ve "+ düşerse dur" seçenekleri var. Nadir eşyada başlamadan sorar, takılı eşyaya dokunmaz.
+- Karakter şehirde ve bot durmuş olmalı. Elle bastıkların da Seyir'e yazılır.
+
+**Eşya listesi**
+
+- 3.000 sınırı kalktı: bütün eşyalar listelenir, Ctrl+A hepsini seçer, verilen harf hepsine yazılır.
+- Sütun başlığına tıklayınca sıralanır (level, derece, tür...), ikinci tıkta ters sıralanır.
+- Harfe göre süzme: depoya gidenler, satılanlar, hem C hem D olanlar, harfsizler.
+- İsimle arama artık seçili filtrelerin içinde çalışır.
+
+**Bildirim geçmişi**
+
+- Bildirimler sekmesinde son 7 günün bildirimleri listelenir: ölüm, unique, özel mesaj, nadir eşya, çanta, şehir özeti, bağlantı kopması. Windows bildirimi kapalı olanlar da yazılır.
+
+**Şehir ve çanta**
+
+- Çantada 3 boş yer kalınca döner (sayı Koruma sekmesinden değişir). Sunucu üst üste "çanta dolu" derse de döner.
+- Tanınmayan bir çanta işlemi görünce artık bütün satışı iptal etmez, yalnızca emin olmadığı eşyaya dokunmaz.
+- Depo dolunca haber verir, yer açılana kadar aynı sebeple gidip gelmez.
+- Şehirde yürürken Dönüş Buffları basılır ("Şehrin içinde de bas" işaretliyse) ve hız ilacı içilir. Yeni kutu: "Kasarken de hız ilacını açık tut".
+- Şehirde takılıp çıkamazsa, reverse kullanan karakter return atmaz, doğrudan kasma yerine döner.
+
 ## 0.8.19 (30 Aralık 2026)
 
 - Buffer modu: saldırı listesinde skill olsa da bütün bufflar basılır, saldırı yapılmaz.
